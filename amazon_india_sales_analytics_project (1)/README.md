@@ -1,16 +1,16 @@
 
-# Amazon India: A Decade of Sales Analytics
+Amazon India: A Decade of Sales Analytics
 
 End-to-end Data Analytics Project (Python + SQL + Streamlit Dashboard)
 
-## Project Components
+Project Components
 1. Data Cleaning Pipeline
 2. Exploratory Data Analysis (20 visualizations)
 3. SQL Database Integration
 4. Interactive Dashboard (Streamlit)
 5. Business Insights
 
-## Project Structure
+Project Structure
 data/
     raw/
     cleaned/
@@ -24,7 +24,7 @@ src/
 sql/
 docs/
 
-## Setup
+ Setup
 
 pip install -r requirements.txt
 
